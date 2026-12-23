@@ -1,4 +1,4 @@
-﻿VAN2PAD 7.0   /   Android 8+   /   Windows 10 atau 11 x64
+﻿VAN2PAD 7.1   /   Android 8+   /   Windows 10 atau 11 x64
 
 PEMASANGAN
 
@@ -6,11 +6,12 @@ PEMASANGAN
    Jalankan Van2pad.exe. Biarkan ViGEmClient.dll di sampingnya.
    Jika panel tidak terbuka, salin alamat lengkap dari jendela penerima
    ke browser laptop. Biarkan jendela penerima tetap terbuka.
-2. Instal Van2pad-7.0.apk di HP. APK ini memakai nama paket dan sertifikat
-   yang sama dengan Van2pad 6.0 yang menjadi dasar pengembangan.
-   Gunakan APK dan penerima versi 7.0 bersama.
+2. Pasang Van2pad-7.1.apk di HP. Kunci 7.0 tidak tersedia saat build.
+   Aplikasi 7.1 menggunakan paket dan tanda tangan baru sehingga dapat
+   dipasang berdampingan. Setelan dari 7.0 tidak ikut pindah.
+   Jika mengunduh paket Windows saja, ambil APK 7.1 secara terpisah.
 3. Di laptop, pilih sambungan dan adaptor jaringan. Klik Buat kode QR.
-   Di HP, ketuk Pindai QR dari laptop. Izinkan kamera untuk pemindaian.
+   Di HP, ketuk Pindai QR. Izinkan kamera untuk pemindaian.
    Jenis sambungan mengikuti QR. Petunjuk tiap sambungan ada di bawah.
 4. Pilih mode di HP dan lihat Monitor input di laptop. Klik Aktifkan input
    sekali untuk sesi ini. Buka game atau aplikasi yang ingin dikendalikan,
@@ -21,6 +22,50 @@ PEMASANGAN
    Jeda di Van2pad hanya melepas input. Jeda juga game jika diperlukan.
 6. F12 menghentikan input. Setelah F12, kehilangan koneksi atau kegagalan
    driver, aktifkan ulang dari laptop. Pilih Keluar untuk menutup penerima.
+
+SETELAN DAN SESI DI VERSI 7.1
+
+  Pilih Kabel USB, Wi-Fi atau Bluetooth di panel web laptop. HP cukup
+  memindai QR atau memasukkan alamat dan PIN untuk USB pribadi HTTP.
+  Panel menyimpan pilihan koneksi dan adaptor di folder konfigurasi
+  pengguna Windows, Van2pad/panel.json. PIN dan izin input hanya berlaku
+  untuk sesi berjalan. Buat QR baru bila menerima koneksi baru.
+
+  Setelan HP disimpan di penyimpanan privat aplikasi. Ketuk Simpan atau
+  Terapkan pada dialog. Pilihan MIRING, sensor dan DPI disimpan langsung.
+  Tiap game dan model gamepad punya setelan sendiri. Gunakan tombol
+  Terakhir untuk membuka lagi profil terakhir. Posisi sensor, tombol
+  tertekan, gas dan rem dikosongkan untuk keamanan setiap kali mulai.
+
+  Saat menekan Home atau berpindah aplikasi, Van2pad menetralkan semua
+  input dan menjaga sambungan lewat layanan Android. Kembali ke aplikasi
+  dan ketuk Mulai, tanpa memindai ulang selama sesi tersambung. Bila
+  tampilan dibuat ulang oleh Android, pilih Terakhir dahulu. Jika perlu,
+  tekan Keluar lalu Minimalkan. Keluar lalu Putuskan sambungan menutup
+  koneksi secara sengaja. F12 melepas input dan memerlukan Aktivasi lagi.
+  Hentikan input & putuskan di web mengakhiri sesi dan membatalkan QR.
+
+  Putus jaringan, paksa berhenti, pembatasan baterai, penghentian proses
+  oleh Android, atau penerima yang ditutup dapat mengakhiri sambungan.
+  Bila Android memutus koneksi di latar belakang, periksa pengaturan
+  baterai Van2pad. Jika PIN lama kedaluwarsa, pindai QR baru.
+
+JANGAN GANGGU SAAT BERMAIN
+
+  Saat pertama kali mengetuk Mulai di profil game, pilih Buka izin
+  Android. Beri akses Jangan Ganggu ke Van2pad 7.1 lalu kembali dan ketuk
+  Mulai. Pilihan Main tanpa senyap juga tersedia. Ikon lonceng di daftar
+  mode mengubah pilihan ini kapan saja. Mode Mouse dan latihan offline
+  tidak mengaktifkan Jangan Ganggu.
+
+  Selama input aktif, notifikasi dan panggilan dapat diredam. Jeda,
+  pindah aplikasi atau penghentian sesi melepas aturan Van2pad. Android
+  10 ke atas memakai aturan khusus dengan media dan alarm diizinkan.
+  Pada Android 8 dan 9 aplikasi memakai filter Hanya alarm jika Jangan
+  Ganggu sebelumnya mati. Suara media dapat ikut dibatasi. Notifikasi
+  sistem tertentu masih mungkin muncul. Bila aplikasi ditutup paksa
+  saat bermain dan senyap masih aktif, buka kembali Van2pad atau matikan
+  aturan Van2pad melalui pengaturan Jangan Ganggu.
 
 OUTPUT OTOMATIS
 
@@ -72,7 +117,13 @@ MOUSE   /   GESER HP ATAU PUTAR PERGELANGAN
   6. Ketuk DPI untuk berpindah antara 400, 800, 1200, 1600 dan 2400.
      Mulai dari 800. Angka ini skala sensitivitas perangkat lunak, bukan
      pengukuran sensor optik. Kecepatan penunjuk Windows juga berpengaruh.
-  7. Aplikasi yang hanya menerima mouse fisik atau membatasi input virtual
+  7. Saat jeda, pilih SET di Mouse Meja. Mulai dengan Seimbang.
+     Jika kursor bergetar, pilih Stabil atau turunkan DPI ke 400.
+     Jika gerakan kecil tidak terbaca, pilih Peka. Balik sumbu jika
+     orientasi perangkat berbeda. Simpan dan diamkan HP saat kalibrasi.
+     Titik di pratinjau menunjukkan arah gerakan lalu kembali ke tengah.
+     Ini tidak memindahkan kursor Windows kembali ke tengah.
+  8. Aplikasi yang hanya menerima mouse fisik atau membatasi input virtual
      bisa mengabaikan gerakan. Uji dahulu di desktop Windows.
 
 SAMBUNGAN
@@ -98,7 +149,7 @@ SAMBUNGAN
   memakai HTTPS dan verifikasi sertifikat sesi. Tethering bisa membuat
   PC memakai kuota data seluler dari HP.
 • Jika sinyal hilang, aplikasi mencoba menyambung kembali hingga
-  lima kali. Jika perlu, buat QR baru. Setelah terhubung, aktifkan
+  sepuluh kali. Jika perlu, buat QR baru. Setelah terhubung, aktifkan
   ulang dengan tangan terlepas dari kontrol.
 • Status di bawah menunjukkan rute dan waktu pulang-pergi pesan (RTT).
   Ketuk untuk melihat jitter, paket per detik dan laju sampel sensor.
@@ -190,19 +241,26 @@ DRIVER DAN PENGUJIAN
   Uji otomatis mencakup logika sensor dengan sampel buatan, sentuhan,
   pergantian perangkat, paket input, gerakan, gulir dan pelepasan tombol.
   Uji koneksi lokal memakai klien Java dan penerima Linux simulasi.
-  HP fisik, jaringan USB, Wi-Fi dan PAN nyata, keluaran driver Windows
+  Uji antarmuka memeriksa 121 kombinasi profil dan ukuran layar.
+  Uji akselerometer sintetis meliputi enam laju sampel 50–200 Hz.
+  HP fisik, mode Jangan Ganggu Android, jaringan USB, Wi-Fi dan PAN nyata, keluaran driver Windows
   serta respons dalam game belum diuji secara langsung.
   Jika game menolak input virtual, gunakan perangkat yang didukungnya.
 
 KODE DAN RUJUKAN
 
-  android berisi sumber APK dan instruksi BUILD.txt. src berisi
+  Di dalam paket lengkap, android berisi sumber APK dan instruksi BUILD.txt. src berisi
   penerima Windows beserta panel dan simulasi. Untuk membangun dari
   folder src dengan Go 1.25.4 di Windows x64, jalankan
     go build -buildvcs=false -trimpath -ldflags="-s -w" -o ../Van2pad.exe .
   Versi Linux hanya mencatat input untuk pengujian. Jalankan tes dari
   src dengan go test -buildvcs=false ./...
 
+  Aturan notifikasi Android
+  https://developer.android.com/reference/android/app/NotificationManager
+  https://developer.android.com/reference/android/service/notification/ZenPolicy.Builder
+  Layanan koneksi Android
+  https://developer.android.com/develop/background-work/services/fgs/service-types
   Sensor gerakan Android
   https://developer.android.com/develop/sensors-and-location/sensors/sensors_motion
   Input mouse Windows
