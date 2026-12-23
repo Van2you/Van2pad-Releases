@@ -1,4 +1,4 @@
-﻿VAN2PAD 7.1   /   Android 8+   /   Windows 10 atau 11 x64
+﻿VAN2PAD 7.2   /   Android 8+   /   Windows 10 atau 11 x64
 
 PEMASANGAN
 
@@ -6,13 +6,13 @@ PEMASANGAN
    Jalankan Van2pad.exe. Biarkan ViGEmClient.dll di sampingnya.
    Jika panel tidak terbuka, salin alamat lengkap dari jendela penerima
    ke browser laptop. Biarkan jendela penerima tetap terbuka.
-2. Pasang Van2pad-7.1.apk di HP. Kunci 7.0 tidak tersedia saat build.
-   Aplikasi 7.1 menggunakan paket dan tanda tangan baru sehingga dapat
-   dipasang berdampingan. Setelan dari 7.0 tidak ikut pindah.
-   Jika mengunduh paket Windows saja, ambil APK 7.1 secara terpisah.
-3. Di laptop, pilih sambungan dan adaptor jaringan. Klik Buat kode QR.
-   Di HP, ketuk Pindai QR. Izinkan kamera untuk pemindaian.
-   Jenis sambungan mengikuti QR. Petunjuk tiap sambungan ada di bawah.
+2. Pasang Van2pad-7.2.apk di HP. Jika sudah memakai versi 7.1,
+   pilih Perbarui tanpa mencopot aplikasi agar setelan tetap ada.
+   Versi 7.0 memakai identitas berbeda dan bisa tetap terpasang.
+   Paket Windows saja tidak menyertakan APK.
+3. Di laptop, tunggu QR muncul otomatis. Hubungkan HP ke Wi-Fi pada
+   router yang sama dengan laptop. Laptop boleh memakai kabel LAN.
+   Di HP, ketuk Pindai QR dan izinkan kamera. Pindai QR dari panel.
 4. Pilih mode di HP dan lihat Monitor input di laptop. Klik Aktifkan input
    sekali untuk sesi ini. Buka game atau aplikasi yang ingin dikendalikan,
    lalu ketuk Mulai di HP. Klik mouse dan tombol keyboard diteruskan ke
@@ -23,13 +23,46 @@ PEMASANGAN
 6. F12 menghentikan input. Setelah F12, kehilangan koneksi atau kegagalan
    driver, aktifkan ulang dari laptop. Pilih Keluar untuk menutup penerima.
 
-SETELAN DAN SESI DI VERSI 7.1
+PEMBARUAN OTOMATIS
 
-  Pilih Kabel USB, Wi-Fi atau Bluetooth di panel web laptop. HP cukup
-  memindai QR atau memasukkan alamat dan PIN untuk USB pribadi HTTP.
-  Panel menyimpan pilihan koneksi dan adaptor di folder konfigurasi
-  pengguna Windows, Van2pad/panel.json. PIN dan izin input hanya berlaku
-  untuk sesi berjalan. Buat QR baru bila menerima koneksi baru.
+  Versi 7.2 perlu dipasang satu kali di HP dan laptop. Mulai dari 7.2,
+  keduanya dapat memeriksa rilis stabil baru secara terpisah melalui
+  https://github.com/Van2you/Van2pad-Releases/releases/latest
+
+  Saat terhubung ke internet, aplikasi mengunduh paket yang lebih baru
+  di latar belakang. Paket bisa memakai kuota seluler. Setiap paket
+  harus cocok dengan indeks yang ditandatangani penerbit. Jika layanan
+  GitHub tidak dapat diakses, kontrol lokal tetap bisa digunakan.
+
+  Android
+  Buka layar awal. Pembaruan diperiksa saat layar dimuat, dengan jeda
+  enam jam setelah pemeriksaan yang menyatakan versi sudah terbaru.
+  Ketuk Cek pembaruan untuk memeriksa sekarang. Bila unduhan siap,
+  ketuk Pasang dan izinkan instalasi dari Van2pad jika Android meminta.
+  Konfirmasikan Perbarui di layar sistem. Pengguna dapat menolak.
+  APK yang tersimpan dapat digunakan lagi tanpa mengunduh ulang jika
+  cache belum dibersihkan. Tidak ada pemasangan saat sedang bermain.
+
+  Windows
+  Ekstrak ke folder yang bisa ditulis, misalnya folder Dokumen.
+  Jangan mengubah nama Van2pad.exe. Saat dibuka, penerima memeriksa
+  rilis. Ia juga memeriksa setiap enam jam jika sesi sedang kosong.
+  Jika paket baru siap, pembaruan dipasang saat penerima berikutnya
+  dibuka. Untuk memasang segera, akhiri sesi HP lalu pilih Pasang &
+  buka ulang pada panel. Tunggu panel baru muncul. Jangan menjalankan
+  dua salinan penerima bersamaan atau memindahkan folder saat memasang.
+  Bila pemasangan gagal, tutup semua penerima dan coba lagi. Jika
+  perlu, unduh ZIP resmi dari tautan di atas dan ekstrak ke folder baru.
+
+SETELAN DAN SESI DI VERSI 7.2
+
+  Panel membuat satu kode untuk alamat lokal yang terdeteksi.
+  HP mencoba beberapa alamat secara paralel dan memeriksa sertifikat
+  sesi sebelum mengirim PIN. Simpan QR dan kode untuk diri sendiri.
+  Izin input hanya berlaku untuk sesi berjalan.
+
+  Gerakan stik, pedal dan indikator kemiringan ditampilkan mengikuti
+  bingkai layar. Pengiriman input berjalan terpisah dari animasi.
 
   Setelan HP disimpan di penyimpanan privat aplikasi. Ketuk Simpan atau
   Terapkan pada dialog. Pilihan MIRING, sensor dan DPI disimpan langsung.
@@ -48,12 +81,12 @@ SETELAN DAN SESI DI VERSI 7.1
   Putus jaringan, paksa berhenti, pembatasan baterai, penghentian proses
   oleh Android, atau penerima yang ditutup dapat mengakhiri sambungan.
   Bila Android memutus koneksi di latar belakang, periksa pengaturan
-  baterai Van2pad. Jika PIN lama kedaluwarsa, pindai QR baru.
+  baterai Van2pad. Jika QR lama kedaluwarsa, pindai QR baru.
 
 JANGAN GANGGU SAAT BERMAIN
 
   Saat pertama kali mengetuk Mulai di profil game, pilih Buka izin
-  Android. Beri akses Jangan Ganggu ke Van2pad 7.1 lalu kembali dan ketuk
+  Android. Beri akses Jangan Ganggu ke Van2pad 7.2 lalu kembali dan ketuk
   Mulai. Pilihan Main tanpa senyap juga tersedia. Ikon lonceng di daftar
   mode mengubah pilihan ini kapan saja. Mode Mouse dan latihan offline
   tidak mengaktifkan Jangan Ganggu.
@@ -128,26 +161,18 @@ MOUSE   /   GESER HP ATAU PUTAR PERGELANGAN
 
 SAMBUNGAN
 
-• Kabel USB. Gunakan kabel data dan aktifkan Tethering USB di Android.
-  Pilih Kabel USB dan adaptor seperti Remote NDIS atau USB Ethernet.
-  Pilih QR HTTPS. Untuk sambungan USB pribadi tersedia opsi lama
-  HTTP dengan IP dan PIN. Opsi ini tidak mengenkripsi lalu lintas.
-• Wi-Fi. Gunakan satu router atau jaringan lokal yang sama. PC boleh
-  menggunakan Ethernet ke router itu. Pilih Wi-Fi dan alamat adaptor
-  tersebut. Hindari jaringan tamu dengan isolasi perangkat.
-• Bluetooth PAN. Pasangkan HP dan PC. Aktifkan Tethering Bluetooth
-  pada HP. Di Windows buka Bluetooth & devices > Devices, pilih HP
-  dan gabung Personal Area Network sebagai Access Point. Nama menu
-  dapat berbeda. Di Windows 10 gunakan Devices and Printers, klik
-  kanan HP dan pilih Connect using > Access point. Segarkan panel,
-  pilih Bluetooth dan adaptor Bluetooth Network Connection.
-  Keduanya harus mendukung jaringan Bluetooth PAN. Pairing biasa
-  saja tidak membuat sambungan. Mode ini memerlukan penerima Windows.
-• Jika koneksi gagal, periksa alamat adaptor dan jam HP. Izinkan
-  Van2pad hanya pada jaringan pribadi yang dipercaya. Jangan bagikan
-  QR atau PIN. Hindari menonaktifkan firewall. Semua rute QR utama
-  memakai HTTPS dan verifikasi sertifikat sesi. Tethering bisa membuat
-  PC memakai kuota data seluler dari HP.
+• Pastikan kedua perangkat memakai 7.2. Jika kamera bermasalah,
+  gunakan Salin kode di panel dan Tempel kode di HP melalui saluran
+  pribadi. Keduanya memakai koneksi lokal terenkripsi yang sama.
+• Jika QR terbaca tetapi gagal tersambung, pastikan kedua perangkat
+  saling terhubung di jaringan rumah. Hindari Wi-Fi tamu dan periksa
+  isolasi perangkat pada router. Periksa apakah VPN memblokir akses
+  lokal. Cocokkan jam di kedua perangkat.
+• Izinkan Van2pad.exe pada jaringan pribadi yang dipercaya di Windows
+  Firewall. Penerima memakai TCP 48261. Biarkan firewall menyala dan
+  jangan teruskan port ke internet. Setelah berganti jaringan, klik
+  Buat QR baru dan pindai lagi. Aplikasi mencoba ulang hingga dua kali
+  jika sambungan awal mengalami gangguan sementara.
 • Jika sinyal hilang, aplikasi mencoba menyambung kembali hingga
   sepuluh kali. Jika perlu, buat QR baru. Setelah terhubung, aktifkan
   ulang dengan tangan terlepas dari kontrol.
@@ -243,7 +268,10 @@ DRIVER DAN PENGUJIAN
   Uji koneksi lokal memakai klien Java dan penerima Linux simulasi.
   Uji antarmuka memeriksa 121 kombinasi profil dan ukuran layar.
   Uji akselerometer sintetis meliputi enam laju sampel 50–200 Hz.
-  HP fisik, mode Jangan Ganggu Android, jaringan USB, Wi-Fi dan PAN nyata, keluaran driver Windows
+  Uji pembaruan memakai simulasi paket yang valid dan rusak.
+  Pemasangan oleh sistem Android dan Windows belum diuji di perangkat.
+  HP fisik, mode Jangan Ganggu Android, jaringan Wi-Fi nyata,
+  keluaran driver Windows
   serta respons dalam game belum diuji secara langsung.
   Jika game menolak input virtual, gunakan perangkat yang didukungnya.
 
@@ -269,10 +297,6 @@ KODE DAN RUJUKAN
   https://wiki.warthunder.com/controls/4785-setting-up-control-axis-and-sensitivity
   Perangkat yang didukung
   https://github.com/nefarius/ViGEmBus
-  Bluetooth PAN di Windows
-  https://support.microsoft.com/id-id/windows/hardware/bluetooth/connect-to-a-bluetooth-network-in-windows
-  Tethering Android
-  https://support.google.com/android/answer/9059108?hl=id
   Sumbu dan pemicu XInput
   https://learn.microsoft.com/id-id/windows/win32/api/xinput/ns-xinput-xinput_gamepad
   Pengaturan War Thunder

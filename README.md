@@ -1,31 +1,36 @@
-# Van2pad
+# Van2pad 7.2
 
-Gunakan HP Android sebagai gamepad atau mouse untuk Windows melalui USB, Wi-Fi, atau Bluetooth PAN.
+Gunakan HP Android sebagai gamepad atau mouse untuk Windows. Hubungkan kedua perangkat ke satu jaringan pribadi dan pindai QR dari panel PC.
 
 **[Lihat rilis terbaru](https://github.com/Van2you/Van2pad-Releases/releases/latest)**
 
-## Unduh Van2pad 7.1
+### Unduh untuk HP dan PC
 
-Unduh kedua file ini untuk mulai bermain.
+- [Van2pad-7.2.apk](https://github.com/Van2you/Van2pad-Releases/releases/download/v7.2/Van2pad-7.2.apk) untuk Android 8 ke atas
+- [Van2pad-7.2-Windows-x64.zip](https://github.com/Van2you/Van2pad-Releases/releases/download/v7.2/Van2pad-7.2-Windows-x64.zip) untuk Windows 10/11 x64
 
-| Perangkat | Unduhan |
-| --- | --- |
-| HP Android 8 atau lebih baru | [Van2pad-7.1.apk](https://github.com/Van2you/Van2pad-Releases/releases/download/v7.1/Van2pad-7.1.apk) |
-| Laptop Windows 10/11 x64 | [Van2pad-7.1-Windows-x64.zip](https://github.com/Van2you/Van2pad-Releases/releases/download/v7.1/Van2pad-7.1-Windows-x64.zip) |
+Dari 7.1, perbarui kedua perangkat satu kali. Pasang APK langsung di atas 7.1 agar setelan tetap tersimpan. Tutup penerima lama, ekstrak ZIP ke folder baru lalu jalankan `Van2pad.exe` bersama DLL di folder yang sama.
 
-ZIP Windows sudah berisi penerima, DLL, panduan, dan lisensi. Pilih ZIP Windows dari tabel di atas. Tombol **Code** hanya mengunduh dokumentasi.
+### Perubahan di 7.2
 
-Versi 7.1 memakai paket dan tanda tangan Android baru. Aplikasi bisa dipasang berdampingan dengan 7.0. Setelan 7.0 tidak ikut pindah.
+- Satu koneksi otomatis lewat jaringan lokal. Panel langsung menampilkan QR. HP mencoba beberapa alamat PC secara paralel dan mencoba lagi jika sambungan awal terganggu.
+- Pengiriman input berjalan terpisah dari animasi. Tampilan stik, pedal dan indikator kemiringan mengikuti laju layar.
+- Versi berikutnya diunduh otomatis dari rilis stabil GitHub setelah pemeriksaan. Android meminta konfirmasi **Pasang**. Windows memasang saat penerima dibuka kembali. Van2pad memeriksa tanda tangan indeks rilis dan isi paket sebelum memasang.
 
-## Cara menggunakan
+### Mulai bermain
 
-1. Pasang APK di HP. Ekstrak ZIP di laptop dan jalankan `Van2pad.exe`. Biarkan `ViGEmClient.dll` di folder yang sama.
-2. Pilih jenis sambungan dan adaptor jaringan di laptop. Buat kode QR dan pindai dari aplikasi di HP. Gunakan jaringan pribadi dan simpan QR serta PIN untuk diri sendiri.
-3. Pilih profil di HP. Klik **Aktifkan input** sekali di laptop lalu tekan **Mulai** di HP.
-4. Tahan **Jeda** untuk berganti profil atau tekan **F12** di laptop untuk menghentikan input.
+1. Hubungkan HP ke Wi-Fi dan PC ke router yang sama. PC boleh memakai kabel LAN. Pindai QR baru melalui aplikasi.
+2. Pilih profil di HP. Klik **Aktifkan input** di PC lalu ketuk **Mulai** di HP. Gunakan **F12** untuk menjeda input.
+3. Jika QR terbaca tetapi gagal tersambung, izinkan Van2pad di Windows Firewall khusus jaringan pribadi yang dipercaya. Hindari Wi-Fi tamu, periksa isolasi perangkat dan akses lokal VPN, lalu pilih **Buat QR baru**.
 
-Saat berpindah aplikasi, input dijeda. Ketuk **Mulai** saat kembali jika sesi masih terhubung. Untuk mengakhiri sesi, pilih **Hentikan input & putuskan** di panel web. Gunakan ikon lonceng untuk mengatur izin Jangan Ganggu.
+Gamepad virtual memerlukan ViGEmBus yang kompatibel. Driver tidak disertakan. Lihat [panduan lengkap](https://github.com/Van2you/Van2pad-Releases/blob/main/MULAI-DI-SINI.txt).
 
-Gamepad virtual memerlukan ViGEmBus yang kompatibel. Pengembangan driver itu telah berakhir. Mode Mouse dapat digunakan tanpa driver tersebut. Akurasi mode Meja bergantung pada sensor HP.
+Pengujian mencakup koneksi lokal dalam simulasi, antarmuka, input dan verifikasi paket. Performa pada HP fisik dan keluaran gamepad di Windows belum diuji langsung.
 
-Baca [panduan lengkap](MULAI-DI-SINI.txt) untuk mengatur kontrol dan kalibrasi. [Halaman rilis 7.1](https://github.com/Van2you/Van2pad-Releases/releases/tag/v7.1) juga menyediakan EXE, DLL, dan checksum secara terpisah.
+### Pengaturan
+
+Saat berpindah aplikasi, input dijeda. Ketuk **Mulai** saat kembali jika sesi masih terhubung. Untuk mengakhiri sesi, pilih **Hentikan input & putuskan** di panel. Ikon lonceng di HP mengatur izin Jangan Ganggu.
+
+Mode Mouse dapat digunakan tanpa ViGEmBus. Akurasi mode Meja bergantung pada sensor HP. Pengembangan driver ViGEmBus telah berakhir.
+
+Pilih APK dan ZIP Windows pada halaman rilis. Arsip yang dibuat GitHub dari repositori hanya berisi dokumentasi dan lisensi.
