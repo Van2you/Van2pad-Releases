@@ -1,18 +1,20 @@
-﻿VAN2PAD 7.2   /   Android 8+   /   Windows 10 atau 11 x64
+﻿VAN2PAD 7.3   /   Android 8+   /   Windows 10 atau 11 x64
 
 PEMASANGAN
 
-1. Tutup penerima lama. Ekstrak seluruh ZIP ini ke folder baru.
-   Jalankan Van2pad.exe. Biarkan ViGEmClient.dll di sampingnya.
-   Jika panel tidak terbuka, salin alamat lengkap dari jendela penerima
-   ke browser laptop. Biarkan jendela penerima tetap terbuka.
-2. Pasang Van2pad-7.2.apk di HP. Jika sudah memakai versi 7.1,
-   pilih Perbarui tanpa mencopot aplikasi agar setelan tetap ada.
-   Versi 7.0 memakai identitas berbeda dan bisa tetap terpasang.
-   Paket Windows saja tidak menyertakan APK.
-3. Di laptop, tunggu QR muncul otomatis. Hubungkan HP ke Wi-Fi pada
-   router yang sama dengan laptop. Laptop boleh memakai kabel LAN.
-   Di HP, ketuk Pindai QR dan izinkan kamera. Pindai QR dari panel.
+1. Dari Van2pad 7.2, pilih Cek pembaruan di panel Windows dan layar
+   awal Android. Akhiri sesi permainan dahulu. Di HP ketuk Pasang
+   lalu konfirmasikan Perbarui. Di PC pilih Pasang & buka ulang.
+   Jika memperbarui secara manual, tutup penerima lama dan ekstrak
+   ZIP Windows ke folder baru. Jalankan Van2pad.exe dan biarkan
+   jendela penerima terbuka. Jika panel tidak muncul, salin alamat
+   lengkap dari jendela penerima ke browser di laptop.
+2. Bila memasang manual, pasang Van2pad-7.3.apk di HP tanpa menghapus
+   7.1 atau 7.2 agar setelan tetap ada. APK terpisah dari ZIP Windows.
+3. Untuk kabel, sambungkan kabel data dan aktifkan Tethering USB di HP.
+   Tunggu Windows mendeteksi adaptor, lalu klik Buat QR baru di panel.
+   Tanpa kabel, hubungkan HP ke Wi-Fi pada router yang sama dengan PC.
+   PC boleh memakai LAN. Ketuk Pindai QR di HP lalu pindai dari panel.
 4. Pilih mode di HP dan lihat Monitor input di laptop. Klik Aktifkan input
    sekali untuk sesi ini. Buka game atau aplikasi yang ingin dikendalikan,
    lalu ketuk Mulai di HP. Klik mouse dan tombol keyboard diteruskan ke
@@ -25,7 +27,7 @@ PEMASANGAN
 
 PEMBARUAN OTOMATIS
 
-  Versi 7.2 perlu dipasang satu kali di HP dan laptop. Mulai dari 7.2,
+  Sejak versi 7.2 pada HP dan laptop,
   keduanya dapat memeriksa rilis stabil baru secara terpisah melalui
   https://github.com/Van2you/Van2pad-Releases/releases/latest
 
@@ -54,7 +56,7 @@ PEMBARUAN OTOMATIS
   Bila pemasangan gagal, tutup semua penerima dan coba lagi. Jika
   perlu, unduh ZIP resmi dari tautan di atas dan ekstrak ke folder baru.
 
-SETELAN DAN SESI DI VERSI 7.2
+SETELAN DAN SESI DI VERSI 7.3
 
   Panel membuat satu kode untuk alamat lokal yang terdeteksi.
   HP mencoba beberapa alamat secara paralel dan memeriksa sertifikat
@@ -86,7 +88,7 @@ SETELAN DAN SESI DI VERSI 7.2
 JANGAN GANGGU SAAT BERMAIN
 
   Saat pertama kali mengetuk Mulai di profil game, pilih Buka izin
-  Android. Beri akses Jangan Ganggu ke Van2pad 7.2 lalu kembali dan ketuk
+  Android. Beri akses Jangan Ganggu ke Van2pad 7.3 lalu kembali dan ketuk
   Mulai. Pilihan Main tanpa senyap juga tersedia. Ikon lonceng di daftar
   mode mengubah pilihan ini kapan saja. Mode Mouse dan latihan offline
   tidak mengaktifkan Jangan Ganggu.
@@ -126,42 +128,65 @@ OUTPUT OTOMATIS
   Tampilan nama perangkat dan ikon tombol bergantung pada game dan Steam
   Input. Penyesuaian penerbangan di SET tetap tersedia dari HP saja.
 
-MOUSE   /   GESER HP ATAU PUTAR PERGELANGAN
+MOUSE   /   TOUCHPAD DAN SENSOR
 
-  1. Pilih Mouse di APK. Layar beralih ke posisi tegak. Letakkan HP dengan
-     layar menghadap atas, ujung atas mengarah menjauhi badan.
-  2. Meja memakai akselerometer. Letakkan HP mendatar di permukaan halus
-     dan stabil. Ketuk Kalibrasi, lalu diamkan sampai Sensor siap. Ketuk
-     Mulai dan geser seluruh HP pendek-pendek sambil menjaga arahnya.
-     Sensor memperkirakan jarak dari percepatan. Permukaan miring, getaran,
-     benturan, perubahan sudut dan gerakan yang sangat pelan dapat memicu
-     drift atau mengurangi akurasi. Kalibrasi ulang jika kursor meleset.
-  3. Gyro memakai giroskop bila tersedia. Pegang HP hampir mendatar dan
-     diamkan sebentar. Ketuk Mulai. Putar ujung atas ke kiri atau kanan
-     untuk bergerak menyamping. Angkat atau turunkan ujung atas untuk
-     menggerakkan kursor naik atau turun. Coba Gyro jika Meja kurang stabil.
-  4. Kotak bertitik hanya menunjukkan arah gerakan. Tahan posisi membekukan
-     gerakan agar HP dapat dipindahkan, lalu lepaskan. Mengganti sensor
-     atau mengkalibrasi akan menjeda input. Tekan Mulai untuk melanjutkan.
-  5. Tekan dan tahan Klik kiri sambil menggerakkan HP untuk menyeret.
-     Tombol kanan atas melakukan klik kanan. Di kanan bawah, Maju dan
-     Kembali adalah tombol tambahan X2 dan X1. Di tengah, ketuk panah untuk
-     menggulir, tahan untuk mengulang, atau ketuk roda untuk klik tengah.
-  6. Ketuk DPI untuk berpindah antara 400, 800, 1200, 1600 dan 2400.
-     Mulai dari 800. Angka ini skala sensitivitas perangkat lunak, bukan
-     pengukuran sensor optik. Kecepatan penunjuk Windows juga berpengaruh.
-  7. Saat jeda, pilih SET di Mouse Meja. Mulai dengan Seimbang.
-     Jika kursor bergetar, pilih Stabil atau turunkan DPI ke 400.
-     Jika gerakan kecil tidak terbaca, pilih Peka. Balik sumbu jika
-     orientasi perangkat berbeda. Simpan dan diamkan HP saat kalibrasi.
-     Titik di pratinjau menunjukkan arah gerakan lalu kembali ke tengah.
-     Ini tidak memindahkan kursor Windows kembali ke tengah.
-  8. Aplikasi yang hanya menerima mouse fisik atau membatasi input virtual
-     bisa mengabaikan gerakan. Uji dahulu di desktop Windows.
+  Pilih Mouse. Setelah terhubung, aktifkan input di panel lalu ketuk
+  Mulai. Tahan Jeda sebelum membuka SET. Setelan DPI, filter dan arah
+  disimpan per mode. DPI adalah skala kecepatan aplikasi. Gerakan juga
+  dipengaruhi setelan penunjuk Windows.
 
-SAMBUNGAN
+  TOUCHPAD
+  • Geser satu jari untuk menggerakkan kursor. Ketuk untuk klik kiri.
+  • Ketuk dua jari untuk klik kanan. Geser keduanya untuk menggulir.
+  • Ketuk dua kali di tempat yang sama lalu geser pada sentuhan kedua
+    untuk menyeret. Bisa juga tahan Klik kiri lalu geser jari lain.
+  • Ketuk DPI untuk mengatur kecepatan. SET mengatur akselerasi
+    serta arah kursor dan kecepatan gulir.
 
-• Pastikan kedua perangkat memakai 7.2. Jika kamera bermasalah,
+  RODA TENGAH DI SEMUA MODE
+  • Ketuk roda untuk klik tengah. Untuk scroll, langsung geser roda ke
+    atas atau bawah. Jarak geser menentukan banyaknya langkah gulir.
+  • Tahan tanpa menggeser selama 0,3 detik untuk menahan klik tengah.
+    Angkat jari untuk melepas. Tombol Maju dan Kembali mengirim X2/X1.
+
+  MEJA
+  • Letakkan HP mendatar, layar menghadap atas dan ujung atas menjauhi
+    badan. Ketuk Kalibrasi dan diamkan. Tunggu Sensor siap lalu Mulai.
+  • Geser seluruh HP dalam gerakan pendek. Akselerometer mengukur
+    percepatan sehingga jarak dan kecepatan konstan hanya diperkirakan.
+    Jika kursor meleset, pilih Stabil untuk getaran atau Peka untuk
+    gerakan kecil. Untuk pekerjaan presisi, gunakan Touchpad.
+
+  GYRO ATAU MIRING
+  • Dengan giroskop, pegang HP dengan stabil saat kalibrasi. Putar
+    ujung atas ke kiri atau kanan. Angkat atau turunkan ujung atas
+    untuk mengatur gerak vertikal. SET bisa membalik masing-masing arah.
+  • Tanpa giroskop, tombol Miring menggunakan akselerometer. Pegang HP
+    hampir datar dan kalibrasikan. Miringkan ke arah tujuan. Kecepatan
+    bertambah sesuai kemiringan. Kembalikan ke sudut awal untuk berhenti.
+    Tanpa kedua sensor, Touchpad tetap tersedia.
+  • Tahan posisi membekukan kursor saat mengangkat atau memindahkan HP.
+    Titik pratinjau menunjukkan arah dan tidak menentukan posisi layar.
+
+SAMBUNGAN DAN LATENSI
+
+• Panel memprioritaskan adaptor tethering yang terdeteksi. Periksa
+  tulisan Adaptor USB di laptop atau USB di HP. Jika yang muncul Lokal,
+  periksa kabel data dan tethering, akhiri sesi, lalu buat QR baru.
+  Pengenalan adaptor bergantung pada nama dan deskripsi di Windows.
+  Koneksi kabel ini tidak memerlukan USB debugging. Tethering dapat
+  memakai kuota seluler. Matikan sesudah digunakan jika perlu.
+• Paket input dikirim lewat koneksi lokal terenkripsi. Ketuk indikator
+  ms untuk melihat RTT, median dan P95 dari maksimal 120 sampel terakhir.
+  P95 berarti sekitar 95% sampel berada pada atau di bawah angka itu.
+  Uji sambil menggerakkan kontrol setidaknya 15 detik di tiap jalur.
+  Bandingkan median dan P95. RTT dihitung dari waktu pengiriman aplikasi
+  hingga balasan penerima. Waktu sensor, layar dan game juga berpengaruh.
+  Latensi di bawah 1 ms belum terverifikasi pada perangkat fisik.
+• Android 10 ke atas dapat memprioritaskan latensi rendah Wi-Fi saat
+  bermain di latar depan. Dukungan bergantung pada HP dan konsumsi
+  daya bisa meningkat.
+• Pastikan kedua perangkat memakai 7.3. Jika kamera bermasalah,
   gunakan Salin kode di panel dan Tempel kode di HP melalui saluran
   pribadi. Keduanya memakai koneksi lokal terenkripsi yang sama.
 • Jika QR terbaca tetapi gagal tersambung, pastikan kedua perangkat
@@ -260,17 +285,27 @@ KONTROL LAIN
 
 DRIVER DAN PENGUJIAN
 
+  Panel Gamepad virtual memeriksa dua komponen secara terpisah.
+  ViGEmClient adalah pustaka x64. Bila file di sebelah Van2pad.exe
+  hilang atau berbeda, penerima memakai salinan bawaan yang diverifikasi
+  di folder pengguna dan tidak menimpa file lama.
+  ViGEmBus adalah driver Windows. Bila status Tidak terhubung, periksa
+  instalasi driver dan gunakan tautan resmi pada Panduan driver bila
+  kompatibel. Mulai ulang PC jika diminta lalu klik Periksa ulang.
+  Untuk menguji gamepad, pilih profil di HP dan periksa joy.cpl.
   Gamepad virtual memerlukan ViGEmBus yang sesuai. Driver tidak
   disertakan. Proyek driver tersebut sudah berakhir. Pertimbangkan
   kompatibilitas sebelum memasang. Gunakan rilis resmi saja.
   Uji otomatis mencakup logika sensor dengan sampel buatan, sentuhan,
   pergantian perangkat, paket input, gerakan, gulir dan pelepasan tombol.
   Uji koneksi lokal memakai klien Java dan penerima Linux simulasi.
-  Uji antarmuka memeriksa 121 kombinasi profil dan ukuran layar.
+  Uji antarmuka memeriksa 121 kombinasi profil dan ukuran layar,
+  gestur Touchpad, roda tengah dan pelepasan input. Simulasi juga
+  menguji jalur USB dan cadangan, DLL rusak serta DLL yang hilang.
   Uji akselerometer sintetis meliputi enam laju sampel 50–200 Hz.
   Uji pembaruan memakai simulasi paket yang valid dan rusak.
   Pemasangan oleh sistem Android dan Windows belum diuji di perangkat.
-  HP fisik, mode Jangan Ganggu Android, jaringan Wi-Fi nyata,
+  HP fisik, mode Jangan Ganggu Android, tethering USB fisik, Wi-Fi nyata,
   keluaran driver Windows
   serta respons dalam game belum diuji secara langsung.
   Jika game menolak input virtual, gunakan perangkat yang didukungnya.
@@ -289,6 +324,8 @@ KODE DAN RUJUKAN
   https://developer.android.com/reference/android/service/notification/ZenPolicy.Builder
   Layanan koneksi Android
   https://developer.android.com/develop/background-work/services/fgs/service-types
+  Tethering USB
+  https://support.google.com/android/answer/9059108?hl=id
   Sensor gerakan Android
   https://developer.android.com/develop/sensors-and-location/sensors/sensors_motion
   Input mouse Windows
