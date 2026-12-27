@@ -1,30 +1,31 @@
-# Van2pad 8.0
+# Van2pad 8.1
 
-Gunakan HP Android sebagai gamepad, keyboard, mouse atau touchpad untuk Windows. Versi 8.0 membuka penerima langsung di jendela Windows.
+Pilih input yang dikirim setiap tombol dan beri nama sendiri di layar HP. Pengaturan tersimpan terpisah untuk Xbox, PS2, PS3, PS5 dan tiap profil permainan.
 
 ### Unduhan
 
-- [Van2pad-8.0.apk](https://github.com/Van2you/Van2pad-Releases/releases/download/v8.0/Van2pad-8.0.apk) untuk Android 8 ke atas
-- [Van2pad-8.0-Windows-x64.zip](https://github.com/Van2you/Van2pad-Releases/releases/download/v8.0/Van2pad-8.0-Windows-x64.zip) untuk Windows 10 dan 11 x64
+- [Van2pad-8.1.apk](https://github.com/Van2you/Van2pad-Releases/releases/download/v8.1/Van2pad-8.1.apk) untuk Android 8 ke atas
+- [Van2pad-8.1-Windows-x64.zip](https://github.com/Van2you/Van2pad-Releases/releases/download/v8.1/Van2pad-8.1-Windows-x64.zip) untuk Windows 10 dan 11 x64
 
-### Perubahan 8.0
+### Mengubah tombol
 
-- **Panel Windows** menampilkan QR, aktivasi, monitor input, pemeriksaan driver, dan pembaruan. Minimalkan saat bermain untuk menghentikan pembaruan tampilan. Browser hanya terbuka jika memilih **Panel web**.
-- **Pemulihan koneksi** menetralkan input setelah jeda paket sekitar 300 ms. Jika sesi masih aktif, ketuk **Mulai** di HP setelah sinyal stabil. Untuk sambungan baru, aktifkan lagi di laptop.
-- **Getaran HP** bisa diatur dari **Pilih mode → Getar**. Atur sentuhan tombol dan getaran game secara terpisah. Gunakan **Uji getaran** untuk mencoba. Getaran game memerlukan dukungan game, gamepad virtual aktif dan motor getar di HP.
+1. Buka **Gamepad** di HP dan pilih model. Jika sedang bermain, tahan **Jeda** lebih dulu.
+2. Ketuk **SET → Input & nama tombol**. Pilih tombol sesuai posisi aslinya.
+3. Pilih **Input gamepad**, ketik **Nama di layar** hingga 16 karakter, lalu ketuk **Simpan**.
 
-### Memperbarui
+Contohnya, pilih posisi A, atur input ke RB dan beri nama Nitro. Saat menekan Nitro, game menerima RB. Mengganti nama saja mempertahankan input lama. Nama di dalam game mengikuti pengaturan game tersebut.
 
-Dari versi 7.2–7.4, akhiri sesi lalu pilih **Cek pembaruan** di HP dan laptop. Di Android, pilih **Pasang** dan konfirmasikan **Perbarui**. Di panel Windows lama, pilih **Pasang & buka ulang** saat paket siap.
+- Atur tombol depan, D-pad, bumper, trigger, tombol tengah, klik stik, dan kedua stik analog. Dua tombol boleh memakai input yang sama. Pilih **Mati** untuk menonaktifkan satu kontrol.
+- Ketuk **Pulihkan** untuk mengembalikan satu tombol atau **Pulihkan semua** untuk seluruh pemetaan profil, lalu simpan. Tombol navigasi, Mulai dan Jeda tetap tersedia.
+- Profil balap, TR Legacy dan penerbangan memiliki pengaturan masing-masing. Pada profil terbang, pilih output gamepad untuk memakai pemetaan gamepad. Preset daya bisa diberi nama dan diatur ulang.
+- Pilihan baru khusus gamepad. Mode Keyboard dan Mouse tetap terpisah. Gunakan **EDIT** jika ingin mengubah posisi atau ukuran kontrol.
 
-Untuk pemasangan manual, pasang APK di atas versi lama agar setelan tetap tersimpan. Tutup penerima lama, ekstrak seluruh ZIP ke folder baru, lalu jalankan `Van2pad.exe`. Perbarui kedua perangkat.
+### Pembaruan dan penggunaan
 
-### Mulai menggunakan
+Akhiri sesi, lalu pilih **Cek pembaruan** pada HP dan laptop yang menjalankan versi 7.2 atau lebih baru. Konfirmasi pemasangan di Android. Di laptop, pasang pembaruan yang sudah siap atau buka ulang penerima.
 
-1. Aktifkan tethering USB melalui kabel data atau gunakan satu jaringan lokal. Pindai QR yang muncul di jendela Windows dengan Van2pad di HP.
-2. Klik **Aktifkan input** di laptop, pilih mode, fokuskan game, lalu ketuk **Mulai** di HP.
-3. Tahan **Jeda** sebelum pindah profil. Tekan **F12** untuk menjeda dari laptop atau **Putuskan sambungan** untuk mengakhiri sesi.
+Untuk pemasangan manual, pasang APK di atas versi lama. Tutup penerima lama, ekstrak seluruh ZIP ke folder baru, lalu buka `Van2pad.exe`. Gunakan tethering USB atau satu jaringan lokal. Pindai QR dengan Van2pad di HP, klik **Aktifkan input** di laptop, lalu ketuk **Mulai**. Tekan **F12** di laptop untuk menjeda input.
 
-Profil gamepad membutuhkan ViGEmBus yang kompatibel. Keyboard dan Mouse bisa digunakan tanpa driver itu. Baca [panduan versi 8.0](https://github.com/Van2you/Van2pad-Releases/releases/download/v8.0/MULAI-DI-SINI.txt).
+8.1 juga menyertakan [fitur 8.0](https://github.com/Van2you/Van2pad-Releases/releases/tag/v8.0) berupa panel Windows tanpa browser otomatis, pemulihan koneksi, dan pengaturan getar. Gamepad virtual memerlukan ViGEmBus yang kompatibel. Lihat [panduan 8.1](https://github.com/Van2you/Van2pad-Releases/releases/download/v8.1/MULAI-DI-SINI.txt).
 
-Simulasi mencakup jeda sinyal 1,65 detik dengan gas 98%, pelepasan input, pemulihan sesi, dan pengiriman getaran buatan. Penggunaan RAM, jendela Win32, driver Windows dan getaran HP fisik belum diuji langsung.
+Pengujian simulasi meliputi pemetaan, penyimpanan per profil, sentuhan bersamaan, pelepasan dan pemulihan input. Pengujian fisik di HP, Windows dan game belum dilakukan.

@@ -1,14 +1,14 @@
-﻿VAN2PAD 8.0   /   Android 8+   /   Windows 10 atau 11 x64
+﻿VAN2PAD 8.1   /   Android 8+   /   Windows 10 atau 11 x64
 
 PEMASANGAN
 
-1. Jika sudah memakai 7.2 sampai 7.4, periksa pembaruan di laptop dan
+1. Jika sudah memakai 7.2 sampai 8.0, periksa pembaruan di laptop dan
    di layar awal HP setelah versi baru terbit di GitHub. Akhiri sesi
    sebelum memasang. Untuk memasang secara manual, tutup penerima lama,
-   ekstrak semua isi Van2pad-8.0-Windows-x64.zip ke folder baru, lalu
+   ekstrak semua isi Van2pad-8.1-Windows-x64.zip ke folder baru, lalu
    jalankan Van2pad.exe dari folder tersebut. Jangan jalankan dari ZIP.
    Jika memakai paket Windows-Android, buka folder Van2pad di dalamnya.
-2. Pasang Van2pad-8.0.apk di HP. Pilih Perbarui agar setelan lama tetap
+2. Pasang Van2pad-8.1.apk di HP. Pilih Perbarui agar setelan lama tetap
    tersimpan. Tidak perlu menghapus versi sebelumnya dari penerbit ini.
 3. Untuk kabel, sambungkan kabel data dan aktifkan Tethering USB di HP.
    Tunggu Windows mendeteksi adaptor, lalu klik Buat QR baru di panel.
@@ -26,7 +26,38 @@ PEMASANGAN
    penghentian darurat, aktifkan ulang dari panel. Jika gamepad virtual
    tidak tersedia, Keyboard dan Mouse tetap dapat digunakan.
 
-PANEL WINDOWS 8.0
+INPUT DAN NAMA TOMBOL 8.1
+
+  1. Di HP, buka Gamepad dan pilih Xbox, PS2, PS3 atau PS5. Jika sedang
+     bermain, tahan Jeda dahulu. Ketuk SET lalu Input & nama tombol.
+  2. Pilih posisi asli. Ubah Input gamepad untuk menentukan sinyal yang
+     dikirim. Isi Nama di layar, maksimal 16 karakter. Kosongkan nama
+     untuk memakai label otomatis. Ketuk Simpan.
+  3. Contoh di Xbox, pilih posisi A, pilih RB lalu ketik Nitro. Saat
+     menekan Nitro, game menerima RB. Mengubah nama saja tidak mengubah
+     input. Label di dalam game mengikuti pengaturan game tersebut.
+  4. Gunakan Pulihkan untuk satu tombol atau ketuk Pulihkan semua lalu
+     konfirmasikan untuk mengatur ulang profil. Ketuk Simpan. Batal
+     membuang perubahan yang belum disimpan. EDIT tetap mengatur posisi
+     serta ukuran kontrol, terpisah dari pengaturan nama dan input.
+
+  • Pengaturan tersimpan di HP per model gamepad dan per game. Semua
+    kontrol gamepad dapat diberi nama, termasuk D-pad, L3/R3, trigger,
+    kedua stik dan tombol tengah. Untuk menukar stik, atur stik kiri ke
+    stik kanan dan stik kanan ke stik kiri. Pilih Mati untuk menonaktifkan
+    satu kontrol. Tombol Mulai, Jeda dan navigasi aplikasi tetap tersedia.
+  • Beberapa tombol boleh mengirim input yang sama. Input tetap aktif
+    selama salah satunya ditahan. Memilih satu tujuan tidak otomatis
+    menukar fungsi tombol lain. Trigger PS2 tetap digital. Trigger
+    analog yang diarahkan ke tombol digital bekerja sebagai tekan/lepas.
+  • Profil balap, TR Legacy dan penerbangan memiliki pengaturan sendiri
+    di SET. Pada profil terbang, pilih output gamepad agar pemetaan
+    gamepad berlaku. Preset daya juga bisa diberi nama dan diubah ke
+    target 0–100% atau langkah relatif. Sumbu throttle tetap terpisah.
+  • Pemetaan baru hanya memakai input gamepad. Mode Mouse dan Keyboard
+    tetap ada secara terpisah. Nama kustom disimpan lokal di HP.
+
+PANEL WINDOWS 8.1
 
   Van2pad.exe membuka jendela Windows sendiri. QR, salin kode, aktivasi,
   monitor input, pemeriksaan ViGEm, jeda dan pembaruan ada di sini.
@@ -65,7 +96,7 @@ GETARAN HP
   • Sentuhan tombol memberi pulsa singkat saat tombol ditekan. Untuk
     mode balap, periksa juga opsi getar di pengaturan profil. Mode Meja
     menonaktifkan getaran sentuhan supaya sensor mouse tetap stabil.
-  • Getaran dari game memerlukan 8.0 di kedua perangkat, ViGEmBus aktif,
+  • Getaran game memerlukan minimal 8.0 di kedua perangkat, ViGEmBus aktif,
     dan game yang mengirim getaran ke gamepad virtual. Aktifkan vibration
     di dalam game. Mode keyboard dan mouse tidak menerima getaran game.
   • Dua sinyal motor diringkas menjadi satu intensitas pada HP. Dukungan
@@ -76,7 +107,7 @@ GETARAN HP
 
 KEYBOARD DAN MODE RINGAN
 
-  Perbarui HP dan laptop ke 8.0. Pilih Keyboard dan fokuskan jendela
+  Perbarui HP dan laptop ke 8.1. Pilih Keyboard dan fokuskan jendela
   tujuan di Windows. Ketuk Mulai di HP. Gunakan Fn untuk simbol dan
   F1–F11. Ketuk ABC untuk kembali. Tahan atau ketuk Shift, Ctrl atau
   Alt lalu ketuk huruf. Contoh Ctrl lalu C untuk menyalin. Tahan panah,
@@ -119,7 +150,7 @@ PEMBARUAN OTOMATIS
   Bila pemasangan gagal, tutup semua penerima dan coba lagi. Jika
   perlu, unduh ZIP resmi dari tautan di atas dan ekstrak ke folder baru.
 
-SETELAN DAN SESI DI VERSI 8.0
+SETELAN DAN SESI DI VERSI 8.1
 
   Panel membuat satu kode untuk alamat lokal yang terdeteksi.
   HP mencoba beberapa alamat secara paralel dan memeriksa sertifikat
@@ -151,7 +182,7 @@ SETELAN DAN SESI DI VERSI 8.0
 JANGAN GANGGU SAAT BERMAIN
 
   Saat pertama kali mengetuk Mulai di profil game, pilih Buka izin
-  Android. Beri akses Jangan Ganggu ke Van2pad 8.0 lalu kembali dan ketuk
+  Android. Beri akses Jangan Ganggu ke Van2pad 8.1 lalu kembali dan ketuk
   Mulai. Pilihan Main tanpa senyap juga tersedia. Ikon lonceng di daftar
   mode mengubah pilihan ini kapan saja. Keyboard, Mouse dan latihan offline
   tidak mengaktifkan Jangan Ganggu.
@@ -181,7 +212,7 @@ OUTPUT OTOMATIS
     di HP. PS2 memakai L2 dan R2 digital, PS3 dan PS5 memakai analog.
     Select/Create menjadi Share, Start/Options menjadi Options.
     Dukungan game harus mencakup DualShock 4. Tidak ada emulasi DualSense,
-    touchpad, giroskop DS4, atau getaran balik ke HP.
+    touchpad atau giroskop DS4. Getaran mengikuti dukungan game.
   Mouse
     Gerakan relatif dan lima tombol mouse Windows. Tidak perlu ViGEmBus.
 
@@ -249,7 +280,7 @@ SAMBUNGAN DAN LATENSI
 • Android 10 ke atas dapat memprioritaskan latensi rendah Wi-Fi saat
   bermain di latar depan. Dukungan bergantung pada HP dan konsumsi
   daya bisa meningkat.
-• Pastikan kedua perangkat memakai 8.0. Jika kamera bermasalah,
+• Pastikan kedua perangkat memakai 8.1. Jika kamera bermasalah,
   gunakan Salin kode di panel dan Tempel kode di HP melalui saluran
   pribadi. Keduanya memakai koneksi lokal terenkripsi yang sama.
 • Jika QR terbaca tetapi gagal tersambung, pastikan kedua perangkat
@@ -373,6 +404,8 @@ DRIVER DAN PENGUJIAN
   respons dalam game belum diuji secara langsung. Uji simulasi 8.0
   mencakup jeda 1,65 detik saat gas 98%, gas netral sebelum Mulai lagi,
   pengiriman sinyal getar buatan dan pembacaan QR dari matriks panel.
+  Uji 8.1 memeriksa profil Xbox, PS2, PS3 dan PS5, input bersama,
+  penyimpanan nama, pemulihan tombol, perpindahan stik dan trigger.
   Jika game menolak input virtual, gunakan perangkat yang didukungnya.
 
 KODE DAN RUJUKAN
