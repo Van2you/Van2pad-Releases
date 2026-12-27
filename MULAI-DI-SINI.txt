@@ -1,16 +1,15 @@
-﻿VAN2PAD 7.4   /   Android 8+   /   Windows 10 atau 11 x64
+﻿VAN2PAD 8.0   /   Android 8+   /   Windows 10 atau 11 x64
 
 PEMASANGAN
 
-1. Dari Van2pad 7.2 atau 7.3, pilih Cek pembaruan di panel Windows dan layar
-   awal Android. Akhiri sesi permainan dahulu. Di HP ketuk Pasang
-   lalu konfirmasikan Perbarui. Di PC pilih Pasang & buka ulang.
-   Jika memperbarui secara manual, tutup penerima lama dan ekstrak
-   ZIP Windows ke folder baru. Jalankan Van2pad.exe dan biarkan
-   jendela penerima terbuka. Jika panel tidak muncul, salin alamat
-   lengkap dari jendela penerima ke browser di laptop.
-2. Bila memasang manual, pasang Van2pad-7.4.apk di HP tanpa menghapus
-   7.1, 7.2 atau 7.3 agar setelan tetap ada. APK terpisah dari ZIP Windows.
+1. Jika sudah memakai 7.2 sampai 7.4, periksa pembaruan di laptop dan
+   di layar awal HP setelah versi baru terbit di GitHub. Akhiri sesi
+   sebelum memasang. Untuk memasang secara manual, tutup penerima lama,
+   ekstrak semua isi Van2pad-8.0-Windows-x64.zip ke folder baru, lalu
+   jalankan Van2pad.exe dari folder tersebut. Jangan jalankan dari ZIP.
+   Jika memakai paket Windows-Android, buka folder Van2pad di dalamnya.
+2. Pasang Van2pad-8.0.apk di HP. Pilih Perbarui agar setelan lama tetap
+   tersimpan. Tidak perlu menghapus versi sebelumnya dari penerbit ini.
 3. Untuk kabel, sambungkan kabel data dan aktifkan Tethering USB di HP.
    Tunggu Windows mendeteksi adaptor, lalu klik Buat QR baru di panel.
    Tanpa kabel, hubungkan HP ke Wi-Fi pada router yang sama dengan PC.
@@ -27,9 +26,57 @@ PEMASANGAN
    penghentian darurat, aktifkan ulang dari panel. Jika gamepad virtual
    tidak tersedia, Keyboard dan Mouse tetap dapat digunakan.
 
+PANEL WINDOWS 8.0
+
+  Van2pad.exe membuka jendela Windows sendiri. QR, salin kode, aktivasi,
+  monitor input, pemeriksaan ViGEm, jeda dan pembaruan ada di sini.
+  Minimalkan jendela untuk bermain. Saat diminimalkan, panel berhenti
+  memperbarui tampilan dan penerima tetap berjalan. Tombol X mengakhiri
+  sesi dan menutup aplikasi. Panel web hanya dibuka jika kamu memilihnya
+  sendiri, misalnya untuk latihan di browser. Tutup tab setelah latihan.
+  Jangan membagikan QR atau kode yang disalin ke clipboard.
+
+JIKA SINYAL TERSENDAT
+
+  Saat bermain, jeda paket sekitar 300 ms membuat penerima menetralkan
+  tombol, stik dan pedal. Koneksi tetap terbuka selama pemulihan singkat.
+  Setelah sinyal kembali, lepaskan sentuhan lalu ketuk Mulai lagi di HP.
+  Izin pada laptop tetap berlaku selama sesi yang sama. Paket input lama
+  ditahan sampai HP mengonfirmasi kondisi netral.
+
+  Jika laptop tak merespons sekitar 8 detik, HP mencoba menyambung ulang.
+  Penerima mengakhiri sesi yang tidak mengirim paket selama 9 detik.
+  Sambungan yang ditutup oleh sistem bisa berakhir lebih cepat. Untuk
+  sesi baru, aktifkan input kembali dari laptop. Putuskan sambungan dari
+  panel jika ingin membatalkan QR. F12 menjeda dan mencabut izin input.
+
+  Panel menampilkan jumlah jeda sejak penerima dibuka dan pesan saat
+  koneksi hilang. Jika masalah berulang, catat pesannya dan apakah saat
+  itu menggunakan Tethering USB atau jaringan lokal. Setelah berganti
+  jaringan dan alamat IP, buat QR baru. Periksa juga izin baterai di HP.
+
+GETARAN HP
+
+  Di layar Pilih mode, ketuk Getar di samping Ringan. Atur Sentuhan tombol
+  dan Getaran game secara terpisah dari 0 hingga 100%. Nilai 0 mematikan
+  efek terkait. Pilihan tersimpan di HP. Uji getaran memakai nilai terbesar
+  dari kedua pengaturan. Pengujian ini tidak memerlukan game aktif.
+
+  • Sentuhan tombol memberi pulsa singkat saat tombol ditekan. Untuk
+    mode balap, periksa juga opsi getar di pengaturan profil. Mode Meja
+    menonaktifkan getaran sentuhan supaya sensor mouse tetap stabil.
+  • Getaran dari game memerlukan 8.0 di kedua perangkat, ViGEmBus aktif,
+    dan game yang mengirim getaran ke gamepad virtual. Aktifkan vibration
+    di dalam game. Mode keyboard dan mouse tidak menerima getaran game.
+  • Dua sinyal motor diringkas menjadi satu intensitas pada HP. Dukungan
+    bergantung pada motor, pengaturan Android dan mode senyap. Jika HP
+    tidak dapat mengatur kekuatan motor, durasi pulsa disesuaikan.
+    Efek berhenti saat dijeda atau terputus. Sinyal yang tak diperbarui
+    dibatasi agar HP tidak bergetar terus.
+
 KEYBOARD DAN MODE RINGAN
 
-  Perbarui HP dan laptop ke 7.4. Pilih Keyboard dan fokuskan jendela
+  Perbarui HP dan laptop ke 8.0. Pilih Keyboard dan fokuskan jendela
   tujuan di Windows. Ketuk Mulai di HP. Gunakan Fn untuk simbol dan
   F1–F11. Ketuk ABC untuk kembali. Tahan atau ketuk Shift, Ctrl atau
   Alt lalu ketuk huruf. Contoh Ctrl lalu C untuk menyalin. Tahan panah,
@@ -66,13 +113,13 @@ PEMBARUAN OTOMATIS
   Jangan mengubah nama Van2pad.exe. Saat dibuka, penerima memeriksa
   rilis. Ia juga memeriksa setiap enam jam jika sesi sedang kosong.
   Jika paket baru siap, pembaruan dipasang saat penerima berikutnya
-  dibuka. Untuk memasang segera, akhiri sesi HP lalu pilih Pasang &
-  buka ulang pada panel. Tunggu panel baru muncul. Jangan menjalankan
+  dibuka. Untuk memasang segera, akhiri sesi HP lalu pilih Pasang
+  update di panel Windows. Tunggu panel baru muncul. Jangan menjalankan
   dua salinan penerima bersamaan atau memindahkan folder saat memasang.
   Bila pemasangan gagal, tutup semua penerima dan coba lagi. Jika
   perlu, unduh ZIP resmi dari tautan di atas dan ekstrak ke folder baru.
 
-SETELAN DAN SESI DI VERSI 7.4
+SETELAN DAN SESI DI VERSI 8.0
 
   Panel membuat satu kode untuk alamat lokal yang terdeteksi.
   HP mencoba beberapa alamat secara paralel dan memeriksa sertifikat
@@ -94,7 +141,7 @@ SETELAN DAN SESI DI VERSI 7.4
   tampilan dibuat ulang oleh Android, pilih Terakhir dahulu. Jika perlu,
   tekan Keluar lalu Minimalkan. Keluar lalu Putuskan sambungan menutup
   koneksi secara sengaja. F12 melepas input dan memerlukan Aktivasi lagi.
-  Hentikan input & putuskan di web mengakhiri sesi dan membatalkan QR.
+  Putuskan sambungan di laptop mengakhiri sesi dan membatalkan QR.
 
   Putus jaringan, paksa berhenti, pembatasan baterai, penghentian proses
   oleh Android, atau penerima yang ditutup dapat mengakhiri sambungan.
@@ -104,7 +151,7 @@ SETELAN DAN SESI DI VERSI 7.4
 JANGAN GANGGU SAAT BERMAIN
 
   Saat pertama kali mengetuk Mulai di profil game, pilih Buka izin
-  Android. Beri akses Jangan Ganggu ke Van2pad 7.4 lalu kembali dan ketuk
+  Android. Beri akses Jangan Ganggu ke Van2pad 8.0 lalu kembali dan ketuk
   Mulai. Pilihan Main tanpa senyap juga tersedia. Ikon lonceng di daftar
   mode mengubah pilihan ini kapan saja. Keyboard, Mouse dan latihan offline
   tidak mengaktifkan Jangan Ganggu.
@@ -202,7 +249,7 @@ SAMBUNGAN DAN LATENSI
 • Android 10 ke atas dapat memprioritaskan latensi rendah Wi-Fi saat
   bermain di latar depan. Dukungan bergantung pada HP dan konsumsi
   daya bisa meningkat.
-• Pastikan kedua perangkat memakai 7.4. Jika kamera bermasalah,
+• Pastikan kedua perangkat memakai 8.0. Jika kamera bermasalah,
   gunakan Salin kode di panel dan Tempel kode di HP melalui saluran
   pribadi. Keduanya memakai koneksi lokal terenkripsi yang sama.
 • Jika QR terbaca tetapi gagal tersambung, pastikan kedua perangkat
@@ -295,7 +342,7 @@ KONTROL LAIN
   independen dalam mode miring. Sudut dapat diatur per game. SET untuk
   mengatur respons, EDIT untuk menggeser dan mengubah ukuran kontrol.
   UJI menampilkan data sambungan. Jeda sebelum mengubah pengaturan.
-  Di laptop, Coba simulasi kontrol menampilkan latihan tanpa output.
+  Di laptop, Panel web lalu Coba simulasi kontrol menampilkan latihan tanpa output.
   Dalam simulasi browser, gunakan tombol panah untuk menyimulasikan
   gerakan HP pada mode Mouse dan MIRING. Gunakan APK untuk sensor asli.
 
@@ -306,8 +353,8 @@ DRIVER DAN PENGUJIAN
   hilang atau berbeda, penerima memakai salinan bawaan yang diverifikasi
   di folder pengguna dan tidak menimpa file lama.
   ViGEmBus adalah driver Windows. Bila status Tidak terhubung, periksa
-  instalasi driver dan gunakan tautan resmi pada Panduan driver bila
-  kompatibel. Mulai ulang PC jika diminta lalu klik Periksa ulang.
+  instalasi driver di https://github.com/nefarius/ViGEmBus/releases/tag/v1.22.0
+  bila kompatibel. Mulai ulang PC jika diminta lalu klik Periksa driver.
   Untuk menguji gamepad, pilih profil di HP dan periksa joy.cpl.
   Gamepad virtual memerlukan ViGEmBus yang sesuai. Driver tidak
   disertakan. Proyek driver tersebut sudah berakhir. Pertimbangkan
@@ -322,8 +369,10 @@ DRIVER DAN PENGUJIAN
   Uji pembaruan memakai simulasi paket yang valid dan rusak.
   Pemasangan oleh sistem Android dan Windows belum diuji di perangkat.
   HP fisik, mode Jangan Ganggu Android, tethering USB fisik, Wi-Fi nyata,
-  keluaran driver Windows
-  serta respons dalam game belum diuji secara langsung.
+  jendela Win32 pada Windows, keluaran driver, motor getar fisik dan
+  respons dalam game belum diuji secara langsung. Uji simulasi 8.0
+  mencakup jeda 1,65 detik saat gas 98%, gas netral sebelum Mulai lagi,
+  pengiriman sinyal getar buatan dan pembacaan QR dari matriks panel.
   Jika game menolak input virtual, gunakan perangkat yang didukungnya.
 
 KODE DAN RUJUKAN
@@ -331,7 +380,7 @@ KODE DAN RUJUKAN
   Di dalam paket lengkap, android berisi sumber APK dan instruksi BUILD.txt. src berisi
   penerima Windows beserta panel dan simulasi. Untuk membangun dari
   folder src dengan Go 1.25.4 di Windows x64, jalankan
-    go build -buildvcs=false -trimpath -ldflags="-s -w" -o ../Van2pad.exe .
+    go build -buildvcs=false -trimpath -ldflags="-s -w -H=windowsgui" -o ../Van2pad.exe .
   Versi Linux hanya mencatat input untuk pengujian. Jalankan tes dari
   src dengan go test -buildvcs=false ./...
 
