@@ -1,16 +1,16 @@
-﻿VAN2PAD 7.3   /   Android 8+   /   Windows 10 atau 11 x64
+﻿VAN2PAD 7.4   /   Android 8+   /   Windows 10 atau 11 x64
 
 PEMASANGAN
 
-1. Dari Van2pad 7.2, pilih Cek pembaruan di panel Windows dan layar
+1. Dari Van2pad 7.2 atau 7.3, pilih Cek pembaruan di panel Windows dan layar
    awal Android. Akhiri sesi permainan dahulu. Di HP ketuk Pasang
    lalu konfirmasikan Perbarui. Di PC pilih Pasang & buka ulang.
    Jika memperbarui secara manual, tutup penerima lama dan ekstrak
    ZIP Windows ke folder baru. Jalankan Van2pad.exe dan biarkan
    jendela penerima terbuka. Jika panel tidak muncul, salin alamat
    lengkap dari jendela penerima ke browser di laptop.
-2. Bila memasang manual, pasang Van2pad-7.3.apk di HP tanpa menghapus
-   7.1 atau 7.2 agar setelan tetap ada. APK terpisah dari ZIP Windows.
+2. Bila memasang manual, pasang Van2pad-7.4.apk di HP tanpa menghapus
+   7.1, 7.2 atau 7.3 agar setelan tetap ada. APK terpisah dari ZIP Windows.
 3. Untuk kabel, sambungkan kabel data dan aktifkan Tethering USB di HP.
    Tunggu Windows mendeteksi adaptor, lalu klik Buat QR baru di panel.
    Tanpa kabel, hubungkan HP ke Wi-Fi pada router yang sama dengan PC.
@@ -19,11 +19,27 @@ PEMASANGAN
    sekali untuk sesi ini. Buka game atau aplikasi yang ingin dikendalikan,
    lalu ketuk Mulai di HP. Klik mouse dan tombol keyboard diteruskan ke
    jendela yang sedang aktif.
-5. Untuk ganti mode, tahan Jeda selama 0,42 detik, kembali ke daftar mode,
-   pilih profil baru, lalu ketuk Mulai lagi. Windows mengikuti pilihan HP.
-   Jeda di Van2pad hanya melepas input. Jeda juga game jika diperlukan.
-6. F12 menghentikan input. Setelah F12, kehilangan koneksi atau kegagalan
-   driver, aktifkan ulang dari laptop. Pilih Keluar untuk menutup penerima.
+5. Di Keyboard atau Mouse, ketuk tombol ⇄ untuk beralih langsung.
+   Jika sudah aktif, tidak perlu menekan Mulai lagi. Untuk beralih
+   ke profil permainan, tahan Jeda selama 0,42 detik, buka daftar
+   mode lalu pilih profil dan ketuk Mulai di HP. Izin laptop tetap aktif.
+6. F12 di laptop menghentikan input. Setelah F12, putus koneksi atau
+   penghentian darurat, aktifkan ulang dari panel. Jika gamepad virtual
+   tidak tersedia, Keyboard dan Mouse tetap dapat digunakan.
+
+KEYBOARD DAN MODE RINGAN
+
+  Perbarui HP dan laptop ke 7.4. Pilih Keyboard dan fokuskan jendela
+  tujuan di Windows. Ketuk Mulai di HP. Gunakan Fn untuk simbol dan
+  F1–F11. Ketuk ABC untuk kembali. Tahan atau ketuk Shift, Ctrl atau
+  Alt lalu ketuk huruf. Contoh Ctrl lalu C untuk menyalin. Tahan panah,
+  Del atau Backspace untuk mengulang. Simbol mengikuti tata letak
+  keyboard Windows. Label di HP mengacu ke tata letak AS.
+  Saat berganti mode, semua tombol yang ditahan dilepas. Panel laptop
+  menampilkan status keyboard tanpa memperlihatkan isi ketikan.
+  Pada layar utama, Ringan aktif secara bawaan untuk mengurangi efek
+  bayangan, transisi dan beban indikator. Ketuk Ringan untuk beralih
+  ke Standar. Pilihan tersimpan di HP.
 
 PEMBARUAN OTOMATIS
 
@@ -56,7 +72,7 @@ PEMBARUAN OTOMATIS
   Bila pemasangan gagal, tutup semua penerima dan coba lagi. Jika
   perlu, unduh ZIP resmi dari tautan di atas dan ekstrak ke folder baru.
 
-SETELAN DAN SESI DI VERSI 7.3
+SETELAN DAN SESI DI VERSI 7.4
 
   Panel membuat satu kode untuk alamat lokal yang terdeteksi.
   HP mencoba beberapa alamat secara paralel dan memeriksa sertifikat
@@ -88,9 +104,9 @@ SETELAN DAN SESI DI VERSI 7.3
 JANGAN GANGGU SAAT BERMAIN
 
   Saat pertama kali mengetuk Mulai di profil game, pilih Buka izin
-  Android. Beri akses Jangan Ganggu ke Van2pad 7.3 lalu kembali dan ketuk
+  Android. Beri akses Jangan Ganggu ke Van2pad 7.4 lalu kembali dan ketuk
   Mulai. Pilihan Main tanpa senyap juga tersedia. Ikon lonceng di daftar
-  mode mengubah pilihan ini kapan saja. Mode Mouse dan latihan offline
+  mode mengubah pilihan ini kapan saja. Keyboard, Mouse dan latihan offline
   tidak mengaktifkan Jangan Ganggu.
 
   Selama input aktif, notifikasi dan panggilan dapat diredam. Jeda,
@@ -186,7 +202,7 @@ SAMBUNGAN DAN LATENSI
 • Android 10 ke atas dapat memprioritaskan latensi rendah Wi-Fi saat
   bermain di latar depan. Dukungan bergantung pada HP dan konsumsi
   daya bisa meningkat.
-• Pastikan kedua perangkat memakai 7.3. Jika kamera bermasalah,
+• Pastikan kedua perangkat memakai 7.4. Jika kamera bermasalah,
   gunakan Salin kode di panel dan Tempel kode di HP melalui saluran
   pribadi. Keduanya memakai koneksi lokal terenkripsi yang sama.
 • Jika QR terbaca tetapi gagal tersambung, pastikan kedua perangkat
